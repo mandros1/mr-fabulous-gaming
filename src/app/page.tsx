@@ -25,7 +25,7 @@ export default function Home() {
             </p>
             <div className="hero-ctas">
               <a
-                href="https://www.tiktok.com/@mrfabulousgaming"
+                href="https://www.tiktok.com/@mr.fabulous486"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn btn-primary"
@@ -33,12 +33,28 @@ export default function Home() {
                 Follow on TikTok
               </a>
               <a
-                href="https://www.twitch.tv/mrfabulousgaming"
+                href="https://www.twitch.tv/mrfabulousy"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn btn-ghost"
               >
                 Watch on Twitch
+              </a>
+              <a
+                href="https://www.instagram.com/mr.fabul0s"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn btn-primary"
+              >
+                Follow on Instagram
+              </a>
+              <a
+                href="https://wuww.youtube.com/@mrfabulos0"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn btn-ghost"
+              >
+                Watch on Youtube
               </a>
             </div>
           </div>
