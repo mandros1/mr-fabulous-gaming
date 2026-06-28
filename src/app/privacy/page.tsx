@@ -158,7 +158,7 @@ export default function PrivacyPage() {
             <p>
               If you have any questions about this Privacy Policy or wish to exercise your data rights,
               please contact us at:{' '}
-              <a href="mailto:mr.fabulous.development@gmail.com">contact@mrfabulousgaming.com</a>
+              <a href="mailto:contact@mrfabulousgaming.com">contact@mrfabulousgaming.com</a>
             </p>
           </div>
         </div>

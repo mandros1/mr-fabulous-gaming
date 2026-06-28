@@ -128,7 +128,7 @@ export default function TermsPage() {
           <div className="doc-contact-box">
             <p>
               If you have any questions about these Terms of Service, please contact us at:{' '}
-              <a href="mailto:mr.fabulous.development@gmail.com">contact@mrfabulousgaming.com</a>
+              <a href="mailto:contact@mrfabulousgaming.com">contact@mrfabulousgaming.com</a>
             </p>
           </div>
         </div>
