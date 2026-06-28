@@ -297,6 +297,15 @@
   transition: all 0.15s;
   border: 1px solid transparent;
 }
+.about-link-youtube {
+  background: rgba(255, 0, 0, 0.12);
+  color: #ff6b6b;
+  border-color: rgba(255, 0, 0, 0.25);
+}
+.about-link-youtube:hover {
+  background: rgba(255, 0, 0, 0.22);
+  color: #ff9090;
+}
 .about-link:hover { transform: translateY(-2px); text-decoration: none !important; }
 .about-link-twitch { background: rgba(100,65,165,0.2); color: #a68fe8; border-color: rgba(100,65,165,0.4); }
 .about-link-twitch:hover { background: rgba(100,65,165,0.35); color: #bfaaff; }
