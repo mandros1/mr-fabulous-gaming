@@ -1,1 +1,16 @@
 node_modules
+
+# Next.js build output
+.next
+out
+
+# Env files
+.env
+.env*.local
+
+# TypeScript
+*.tsbuildinfo
+
+# OS / editor
+.DS_Store
+.vscode

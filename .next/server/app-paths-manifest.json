@@ -1,6 +1,0 @@
-{
-  "/hr/page": "app/hr/page.js",
-  "/(en)/privacy/page": "app/(en)/privacy/page.js",
-  "/(en)/terms/page": "app/(en)/terms/page.js",
-  "/(en)/page": "app/(en)/page.js"
-}
