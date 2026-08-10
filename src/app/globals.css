@@ -84,6 +84,15 @@ a:hover { color: var(--pink); text-decoration: underline; }
 }
 .nav-links a:hover { color: var(--text); text-decoration: none; }
 
+.nav-lang {
+  padding: 0.25rem 0.55rem;
+  border: 1px solid var(--border-pink);
+  border-radius: 5px;
+  font-size: 0.75rem !important;
+  letter-spacing: 0.05em;
+}
+.nav-lang:hover { border-color: var(--pink); }
+
 /* ── Footer ── */
 .site-footer {
   border-top: 1px solid var(--border-pink);

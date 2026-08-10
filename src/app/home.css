@@ -229,13 +229,20 @@
   align-items: center;
   gap: 1rem;
 }
-.about-avatar img {
+.about-avatar-frame {
   width: 160px;
   height: 160px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   border-radius: 50%;
-  object-fit: cover;
   border: 3px solid var(--pink-dk);
   background: var(--bg-card);
+}
+.about-avatar-frame img {
+  width: 112px;
+  height: 112px;
+  object-fit: contain;
 }
 .about-avatar-name {
   font-family: var(--font-display);
