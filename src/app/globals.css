@@ -69,6 +69,83 @@ a:hover { color: var(--pink); text-decoration: underline; }
 
 .nav-logo span.accent { color: var(--pink-lt); }
 
+.nav-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  min-width: 0;
+}
+
+.live-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.25rem 0.65rem;
+  border-radius: 99px;
+  text-decoration: none !important;
+  min-width: 0;
+  max-width: 260px;
+  /* Default (any platform without its own variant below, e.g. TikTok): black/white. */
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: #fff;
+}
+.live-badge:hover {
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.live-badge--twitch {
+  background: rgba(145, 70, 255, 0.28);
+  border-color: rgba(145, 70, 255, 0.6);
+  color: #ffffff;
+}
+.live-badge--twitch:hover {
+  background: rgba(129, 78, 80, 0.4);
+  color: rgb(152, 84, 254);
+}
+
+.live-badge--youtube {
+  background: rgba(255, 0, 0, 0.28);
+  border-color: rgba(255, 0, 0, 0.6);
+  color: #fff;
+}
+.live-badge--youtube:hover {
+  background: rgba(255, 0, 0, 0.4);
+}
+
+.live-badge-dot {
+  flex-shrink: 0;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #ff3b3b;
+  animation: live-pulse 1.6s ease-in-out infinite;
+}
+
+@keyframes live-pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.4; transform: scale(0.8); }
+}
+
+.live-badge-label {
+  flex-shrink: 0;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: inherit;
+}
+
+.live-badge-viewers {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: inherit;
+  opacity: 0.85;
+}
+
 .nav-links {
   display: flex;
   gap: 1.5rem;

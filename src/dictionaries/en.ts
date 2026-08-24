@@ -7,6 +7,7 @@ export const en = {
     terms: 'Terms',
     privacy: 'Privacy',
     switchTo: 'HR',
+    liveNow: 'LIVE NOW ON',
   },
   footer: {
     home: 'Home',
@@ -45,14 +46,9 @@ export const en = {
           desc: 'High-energy live sessions — R6 Siege, Tarkov, RPGs, and whatever else is on the radar. Solo or with the squad.',
         },
         {
-          icon: '🎵',
-          title: 'TikTok Highlights',
-          desc: 'The best clips, funniest moments, and most unhinged plays — posted daily to TikTok.',
-        },
-        {
           icon: '📸',
-          title: 'Instagram Highlights',
-          desc: 'Behind-the-scenes, stream recaps, and curated gaming moments saved in Instagram highlights.',
+          title: 'Highlights',
+          desc: 'The best clips, funniest moments, and most unhinged plays — posted often to TikTok and Instagram.',
         },
         {
           icon: '📺',
@@ -61,13 +57,8 @@ export const en = {
         },
         {
           icon: '💬',
-          title: 'Real Community',
+          title: 'Legendary Community',
           desc: 'No bots, no fake hype. An active chat and crew of regulars who show up every session.',
-        },
-        {
-          icon: '🎲',
-          title: 'Variety Chaos',
-          desc: "No two streams are the same. New game? Let's run it. Random idea at 11pm? We're doing it.",
         },
       ],
     },

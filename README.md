@@ -79,6 +79,8 @@ folder (mirroring `src/app/hr/`), and extend `SEGMENT`/`otherLocale` in `src/lib
 ## Project Structure
 
 ```
+api/
+└── twitch-status.js       # Vercel serverless function — see "Live Status" below
 src/
 ├── dictionaries/
 │   ├── en.ts            # English copy (source of truth for the Dictionary type)
@@ -94,6 +96,7 @@ src/
     │   ├── Nav.tsx         # Locale-aware nav + language switcher
     │   ├── Footer.tsx
     │   ├── HomeContent.tsx
+    │   ├── LiveBadge.tsx    # Client-side "LIVE NOW" pill, see "Live Status" below
     │   ├── LegalDoc.tsx     # Shared renderer for Terms/Privacy content blocks
     │   ├── PrivacyContent.tsx
     │   └── TermsContent.tsx
@@ -108,3 +111,29 @@ src/
         ├── terms/page.tsx   # /hr/terms
         └── privacy/page.tsx # /hr/privacy
 ```
+
+## Live Status (Twitch "LIVE NOW" badge)
+
+The hero's "Watch Live" label shows a pulsing **LIVE NOW** badge whenever the Twitch channel
+(`mrfabulousy`, hardcoded in `api/twitch-status.js`) is actually streaming.
+
+The site itself is a static export with no server, but checking live status requires a Twitch app
+access token minted with a **client secret** — a secret that can never be shipped to the browser. So
+this one feature is the exception to "fully static": `api/twitch-status.js` is a small Vercel
+serverless function (zero-config `/api` convention — it deploys independently of the Next.js static
+export and doesn't require dropping `output: 'export'`). It holds the secret server-side, fetches an
+app access token, calls Twitch's Helix `Get Streams` endpoint, and returns just `{ live: boolean }` to
+the browser. `LiveBadge.tsx` polls that endpoint client-side (cached in `sessionStorage` for 60s) and
+renders nothing if the channel is offline or the check fails.
+
+**Setup:**
+1. Register an app at [dev.twitch.tv/console/apps](https://dev.twitch.tv/console/apps) → "Register Your Application". OAuth Redirect URL can be anything valid (e.g. `https://mrfabulousgaming.com`) — it's required by the form but unused by this integration. Category: "Application Integration" (or similar).
+2. Copy the **Client ID**, and generate/copy a **Client Secret**.
+3. In the Vercel project dashboard → Settings → Environment Variables, add:
+   - `TWITCH_CLIENT_ID`
+   - `TWITCH_CLIENT_SECRET`
+4. Redeploy. Without these two variables set, the function returns `{ live: false }` and the badge just never shows — the rest of the site is unaffected.
+
+**Local testing:** `npm run dev` (plain `next dev`) does not run `/api` functions — that's a Vercel
+build-time convention. To test the badge locally, use the [Vercel CLI](https://vercel.com/docs/cli)'s
+`vercel dev` instead, with the two env vars set in a local `.env` file.

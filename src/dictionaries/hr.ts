@@ -8,6 +8,7 @@ export const hr: Dictionary = {
     terms: 'Uvjeti',
     privacy: 'Privatnost',
     switchTo: 'EN',
+    liveNow: 'UŽIVO SADA',
   },
   footer: {
     home: 'Početna',
@@ -46,29 +47,19 @@ export const hr: Dictionary = {
           desc: 'Energični i humoristični streamovi — R6 Siege, Dark and Darker, Tarkov, RPG-ovi i što god se već nađe na radaru. Solo ili s ekipom.',
         },
         {
-          icon: '🎵',
-          title: 'TikTok highlightsi',
-          desc: 'Najbolji klipovi, najsmješniji trenuci i najluđi potezi — objavljuju se svaki dan na TikToku.',
-        },
-        {
           icon: '📸',
-          title: 'Instagram highlightsi',
-          desc: 'Pogled iza kulisa, rekapitulacije streamova i odabrani gaming trenuci sačuvani u Instagram highlightsima.',
+          title: 'Highlightsi',
+          desc: 'Najbolji klipovi, najsmješniji trenuci i najluđi potezi — objavljuju se često na TikToku i Instagramu.',
         },
         {
           icon: '📺',
-          title: 'YouTube snimke',
+          title: 'YouTube VOD-ovi',
           desc: 'Propustili ste stream? Cijele sesije i montirani highlightsi izlaze na YouTubeu, tako da ne propustite ništa.',
         },
         {
           icon: '💬',
           title: 'Legendarna zajednica',
           desc: 'Bez botova, bez lažnog hypea. Aktivan chat i ekipa stalnih gledatelja koji se pojave na kad nemaju šta pametnije radit.',
-        },
-        {
-          icon: '🎲',
-          title: 'Kaos svega',
-          desc: 'Nijedan stream nije isti. Nova igra? Idemo je odigrati. Idiotska taktika u 23h? Radimo je.',
         },
       ],
     },
